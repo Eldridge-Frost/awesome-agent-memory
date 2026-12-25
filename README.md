@@ -107,6 +107,8 @@ Reusable agent-memory workflows and templates for knowledge practices agents can
 - [Pulse](https://github.com/muhammademanaftab/pulse) - MIT license; Claude Code Stop hook that records each session to the user's own Convex deployment, plus a nightly routine that writes Markdown daily notes and project pages and a weekly routine that writes a weekly note into the user's Git repo, with a recall skill that answers questions from those notes.
 - [Strata Sample](https://github.com/Zerokool1986/Strata-sample) - Custom license; commercial use and free redistribution with credit allowed, no resale; knowledge system for coding agents that stores typed Markdown entries with status and provenance in a Git repo, keeps superseded entries readable instead of deleting them, and includes templates, a worked example, and a five-question self-test.
 
+- [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) - CC BY-NC-ND 4.0 source-available license; local-first companion container (single HTML file plus Android wrapper) using the same memory workflow as its sibling project: starred and pinned turns distilled into plain-text memory files with originals kept as sources, corrections superseding rather than deleting earlier facts, automatic summarization for time to first memory, and a voice Hotline (on-device Whisper speech-to-text and Piper text-to-speech) so spoken turns enter the same record.
+
 ## MCP memory servers
 
 Memory servers exposed through the Model Context Protocol. Client support depends on the server transport and authentication method.
